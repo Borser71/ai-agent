@@ -416,7 +416,7 @@ async def ask_question(request: QuestionRequest):
     
     try:
         response = client.chat.completions.create(
-            model="deepseek/deepseek-v3.2",
+            model="anthropic/claude-haiku-5.5:batch",
             messages=messages,
             max_tokens=1500,
             temperature=0,
