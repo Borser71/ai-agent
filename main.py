@@ -19,7 +19,7 @@ logger = logging.getLogger("ai-agent")
 client = OpenAI(
     api_key=OPENROUTER_API_KEY,
     base_url="https://openrouter.ai/api/v1",
-    max_retries=5
+    max_retries=5,
     timeout=30.0  # <--- Увеличиваем ожидание до 30 секунд
 )
 
